@@ -1,0 +1,30 @@
+1. BASLA
+2. Baslangic degiskenlerini tanimla: gold = 1000, can = 100,
+   envanter = [Tahta Kilic (Hasar: 10)], ad = 'savasci', zirh = [],
+   iksir = [Can Iksiri (0), Guc Iksiri (0)].
+3. anamenu() fonksiyonunu cagir:
+   3.1. [1] Yeni Oyun, [2] Cikis, [3] Devam Et seceneklerini goster.
+   3.2. Secim "1" ise yeni oyun bayragi (False) ile devam et.
+   3.3. Secim "2" ise programi sonlandir.
+   3.4. Secim "3" ise kaydi_yukle() fonksiyonunu calistir:
+        3.4.1. kayit.txt varsa can, gold, envanter, zirh, ad ve iksir verilerini oku ve True dondur.
+        3.4.2. kayit.txt yoksa "Hic kaydiniz yok!" yazdir ve ana menuye don.
+   3.5. Gecersiz giriste uyari ver ve menuyu tekrar goster.
+4. EGER kayit yuklenmediyse ilk_sec(ad) fonksiyonunu cagir:
+   4.1. Koy tanitimini sor ve savascinin adini al.
+5. ANA OYUN DONGUSU (while True):
+   5.1. Guncel altin ve can bilgisiyle koy menusunu goster:
+        [1] Muhsin Abi, [2] Atilla, [3] Hatice Teyze, [4] Orman/Magara, [5] Kaydet ve Cik.
+   5.2. "1" -> muhsin_abi(): Bakiye yeterliyse silah satin al ve envanteri guncelle.
+   5.3. "2" -> Atilla(): Bakiye yeterliyse zirh satin al ve zirh listesini guncelle.
+   5.4. "3" -> Hatice_teyze(): Bakiye yeterliyse iksir satin al ve adet artir.
+   5.5. "4" -> orman():
+        5.5.1. Magara ([1]), Orman ([2]) veya Koye Don ([3]) secimini al.
+        5.5.2. Magarada kalan = 4; tum 4 magara canavari kesilmeden Patron (Dayi) gelmesin.
+        5.5.3. Ormanda sonsuz dongude rastgele orman canavari sec.
+        5.5.4. Savas dongusunde (while can > 0 and dusman_can > 0):
+               [1] Saldir, [2] Iksir Kullan, [3] Kac.
+        5.5.5. Oyuncu cani <= 0 ise oyunu bitir; dusman yenilirse altini artir.
+   5.6. "5" -> oyunu_kaydet() ile tum verileri kayit.txt dosyasina yaz ve cik.
+   5.7. Gecersiz giriste uyari ver.
+6. BITIR
