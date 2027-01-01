@@ -16,7 +16,7 @@ Beykoz Üniversitesi Bilişim Güvenliği Teknolojisi bölümü **BLP5111 - Prog
 - **Girdi Doğrulama:** Tüm menü seçimlerinin metin (`str`) olarak kontrol edilmesiyle hatalı tuşlamalarda programın çökmesinin engellenmesi.
 
 ## Dosya Yapısı
-- `mezapotamya.py` : Oyunun ana Python kaynak kodu.
+- `mezopotamya.py` : Oyunun ana Python kaynak kodu.
 - `sozde_kod.txt` : Algoritmanın numaralı sözde kodu.
 - `akis_semasi.png` : Algoritmanın akış şeması görseli.
 - `kayit.txt` : Oyun ilerlemesinin kaydedildiği örnek metin dosyası.
