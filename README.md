@@ -25,4 +25,4 @@ Beykoz Üniversitesi Bilişim Güvenliği Teknolojisi bölümü **BLP5111 - Prog
 ## Nasıl Çalıştırılır?
 Python 3 kurulu bir bilgisayarda terminal üzerinden:
 ```bash
-python final.py
+python mezopotamya.py
